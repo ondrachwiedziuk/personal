@@ -38,6 +38,8 @@ You may use theorems stated in the [course notes](https://www.karlin.mff.cuni.cz
 
 **[18. 11. UFD and Euclidean domains](/assets/files/alg_07.pdf)**
 
+**[25. 11. Systems of polynomial equations](/assets/files/alg_08.pdf)**
+
 ## Literature
 
 - [course notes EN](https://www.karlin.mff.cuni.cz/~kompatscher/teaching/alg1_en.pdf)
