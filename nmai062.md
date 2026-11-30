@@ -40,6 +40,8 @@ You may use theorems stated in the [course notes](https://www.karlin.mff.cuni.cz
 
 **[25. 11. Systems of polynomial equations](/assets/files/alg_08.pdf)**
 
+**[2. 12. Finite fields and their applications](/assets/files/alg_09.pdf)**
+
 ## Literature
 
 - [course notes EN](https://www.karlin.mff.cuni.cz/~kompatscher/teaching/alg1_en.pdf)
