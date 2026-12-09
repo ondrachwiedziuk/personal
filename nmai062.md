@@ -42,6 +42,8 @@ You may use theorems stated in the [course notes](https://www.karlin.mff.cuni.cz
 
 **[2. 12. Finite fields and their applications](/assets/files/alg_09.pdf)**
 
+**[9. 12. Groups and permutations](/assets/files/alg_10.pdf)**
+
 ## Literature
 
 - [course notes EN](https://www.karlin.mff.cuni.cz/~kompatscher/teaching/alg1_en.pdf)
